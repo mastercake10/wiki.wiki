@@ -31,7 +31,8 @@ The whole configuration is made through the GUI and by using certain commands.
 
 The plugin allowes you to customize different generator presets for certain permission, thus for instance you're able to create a default generator generating cobblestone and a vip generator creating cobblestone and gold:
 
-![minecraft screenshot](/img/h-1504395406-3250698-9-cf-0106826.png)
+![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504395406-3250698-9-cf-0106826.png)
+
 
 Generator #1 was set up with the permission `oregen.default` and Generator #2 with `oregen.vip`, therefor you need to provide the respective permission to your players.
 
@@ -59,11 +60,11 @@ After that, you may edit both generators by typing this command:
 
 Now the GUI where you can choose the generator which you want to edit appears:
 
-![H 1504395406 3250698 9 Cf 0106826](/uploads/h-1504395406-3250698-9-cf-0106826.png "H 1504395406 3250698 9 Cf 0106826")
+![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504395406-3250698-9-cf-0106826.png)
 
 Another GUI would pop up if you select a generator where you can put the blocks you want to be generated:
 
-![H 1504396566 4427302 49223 Adfd 7](/uploads/h-1504396566-4427302-49223-adfd-7.png "H 1504396566 4427302 49223 Adfd 7")
+![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504396566-4427302-49223-adfd-7.png)
 
 The gold nugget indicates the current percentage, which should always be at 100.0, otherwise the plugin wouldn't work correctly.
 
@@ -72,9 +73,9 @@ Let's say we want this generator to create 50% cobblestone and 50% iron ore, we 
 2. click on each block in order to change the percentage; a sign will be opened, put 50 in it
 3. voila, your percentage should now be at 100.0.
 
-![H 1504396945 2740433 76972 C 1346](/uploads/h-1504396945-2740433-76972-c-1346.png "H 1504396945 2740433 76972 C 1346")
+![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504396945-2740433-76972-c-1346.png)
 
-![H 1504397137 2180880 3842 Fcdf 83](/uploads/h-1504397137-2180880-3842-fcdf-83.png "H 1504397137 2180880 3842 Fcdf 83")
+![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504397137-2180880-3842-fcdf-83.png)
 
 Now you're ready to go and you are now able to customize the vip generator!
 
@@ -91,8 +92,7 @@ You can enable this by uncommenting the following lines in your config.yml:
 
 By default, the player is handled as AFK after 20 minutes. Keep in mind that you need to set up an AFK - Generator, which should have the afk-generator-name, the permission is inconsequential.
 
-![H 1504396566 4427302 49223 Adfd 7](/uploads/afk-generator-example.png "Example of an AFK-Generator")
-
+![](https://github.com/mastercake10/wiki/raw/master/uploads/afk-generator-example.png)
 
 # Commands
 There are some command for managing the different generators.
