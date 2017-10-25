@@ -17,6 +17,7 @@ Before getting started, you need to have at least one of this plugins installed 
 * ASkyBlock (by tastybento)
 * AcidIsland (by teastybento)
 * uSkyBlock (by R4zorax)
+* IslandWorld
 
 ### final installation
 
