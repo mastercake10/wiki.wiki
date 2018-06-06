@@ -4,16 +4,16 @@
 # Features
 * nice looking GUI / Inventory
 * no config.yml needed
-* multiple generator presets for different permission
+* multiple generators presets for different permission
 * support for sub ids
-* works with ASkyBlock, AcidIsland and uSkyBlock
+* works with ASkyBlock, AcidIsland, uSkyBlock and IslandWorld.
 # Installation
 
 There are some steps needed before AdvancedOreGen can be used.
 
 ### pre requirements
 
-Before getting started, you need to have at least one of this plugins installed on your server:
+Before getting started, you need to have at least one of these plugins installed on your server:
 * ASkyBlock (by tastybento)
 * AcidIsland (by teastybento)
 * uSkyBlock (by R4zorax)
@@ -25,12 +25,12 @@ Before getting started, you need to have at least one of this plugins installed 
 2. drop the .jar file in your plugin folder
 3. restart your server
 
-# Configuration
+# Getting Started & Configuration
 The whole configuration is made through the GUI and by using certain commands.
 
 ### general generator behavior
 
-The plugin allowes you to customize different generator presets for certain permission, thus for instance you're able to create a default generator generating cobblestone and a vip generator creating cobblestone and gold:
+The plugin allows you to customize different generator presets for certain permission, thus, for instance, you're able to create a default generator generating cobblestone and a vip generator creating cobblestone and gold:
 
 ![](https://github.com/mastercake10/wiki/raw/master/uploads/h-1504395406-3250698-9-cf-0106826.png)
 
@@ -82,8 +82,8 @@ Now you're ready to go and you are now able to customize the vip generator!
 
 ### AFK feature
 
-Since version 1.3.2, AdvancedOreGen includes a nice anti afk features that allows you to give players who are mining AFK another generator.
-AFK means, that the player doesn't changes his position during mining.
+Since version 1.3.2, AdvancedOreGen includes a nice anti afk feature that allows you to give players who are mining AFK another generator.
+AFK means, that the player doesn't change his position during mining.
 You can enable this by uncommenting the following lines in your config.yml:
 
 ```yaml
@@ -96,7 +96,7 @@ By default, the player is handled as AFK after 20 minutes. Keep in mind that you
 ![](https://github.com/mastercake10/wiki/raw/master/uploads/afk-generator-example.png)
 
 # Commands
-There are some command for managing the different generators.
+There're some commands for managing and editing different generators.
 
 **Basic commands:**
 `/oregen edit` - opens the GUI where you can choose the generator to edit
